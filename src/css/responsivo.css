@@ -1,0 +1,55 @@
+@media (max-width: 1200px) {
+  .hero {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .btn {
+    width: 24rem;
+    align-self: center;
+  }
+
+  .social {
+    align-self: center;
+    margin-top: 8.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url("../images/bg-mobile.svg");
+    background-size: 100%;
+    padding: 5.7rem 3.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-image {
+    max-width: 13rem;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .description {
+    font-size: 1.6rem;
+  }
+
+  .btn {
+    font-size: 1.4rem;
+  }
+
+  .social-link {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+
+  .social-icon {
+    font-size: 1.2rem;
+  }
+}

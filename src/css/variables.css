@@ -1,0 +1,5 @@
+:root {
+  --bg-color: hsl(257, 40%, 49%);
+  --link-active: hsl(300, 69%, 71%);
+  --max-width-size: 1440px;
+}
